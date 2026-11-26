@@ -1,0 +1,193 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* font-family: 'poppins', sans-serif; */
+    font-family: "Nunito", sans-serif;
+    font-size: 18px;
+}
+
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.header {
+    width: 70%;
+    height: 80px;
+    background-color: #6777ef;
+    display: flex;
+    margin: 30px 0;
+    padding: 15px;
+    border-radius: 3px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header .logo {
+    font-size: 30px;
+    font-weight: bold;
+    color: #fff;
+    font-family: 'poppins', sans-serif;
+}
+
+.cart {
+    width: 80px;
+    display: flex;
+    background-color: #fff;
+    justify-content: space-between;
+    border-radius: 3px;
+    align-items: center;
+    padding: 7px 10px;
+}
+
+.fa-shopping-cart {
+    color: #6777ef;
+}
+
+.container {
+    display: flex;
+    width: 70%;
+    margin-bottom: 30px;
+}
+
+.linha-produtos {
+    display: grid;
+    width: 60%;
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: 20px;
+}
+
+.corpoProduto {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: column;
+    padding: 15px;
+    border: 1px solid #6777ef;
+    border-radius: 5px;
+}
+
+.imgProduto {
+    width: 100%;
+    height: 190px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.produtoMiniatura{
+    max-width: 90%;
+    max-height: 90%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.titulo {
+    display: flex;
+    width: 100%;
+    height: 110px;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+    flex-direction: column;
+    margin-top: 10px;
+}
+
+h2 {
+    color: #333;
+    font-size: 20px;
+}
+
+.button {
+    box-shadow: 0 2px 4px #6777ef;
+    background-color: #6777ef;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 7px 25px;
+    position: relative;
+    cursor: pointer;
+    text-transform: capitalize;
+}
+
+.button:hover {
+    background-color: #0069d9;
+    border-color: #0062cc;
+    color: #fff;
+}
+
+.barraLateral{
+    width: 40%;
+    border-radius: 5px;
+    background-color: #eee;
+    margin-left: 20px;
+    padding: 15px;
+    text-align: center;
+}
+
+.topoCarrinho{
+    background-color: #6777ef;
+    display: flex;
+    align-items: center;
+    height: 40px;
+    border-radius: 3px;
+    padding: 10px;
+    margin-bottom: 20px;
+    color: #fff;
+}
+
+.item-carrinho{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+    background-color: #fff;
+    border-radius: 3px;
+    margin: 10px 10px;
+    border-bottom: 1px solid #aaa;
+}
+
+.linha-imagem {
+    display: flex;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 1px solid #6777ef;
+    align-items: center;
+    justify-content: center;
+}
+
+.img-carrinho {
+    width: 90%;
+    height: 90%;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.rodape {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 0;
+    padding: 10px 0;
+    border-top: 1px solid #333;
+}
+
+.fa-trash-can{
+    box-shadow: 0 2px 4px #fd9b96;
+    border: 1px solid #333;
+    padding: 8px;
+    border-radius: 5px;
+    background-color: #fc544b;
+    border-color: #fc544b;
+    color: #fff;
+}
+
+.fa-trash-can:hover {
+    cursor: pointer;
+    background-color: #fb160a;
+    color: #fff;
+}
